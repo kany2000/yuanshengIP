@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - kanlee"
+        "🇵🇱 PL 01 - kanlee",
+        "🇵🇱 PL 02 - kanlee",
+        "🇵🇱 PL 03 - kanlee",
+        "🇵🇱 PL 04 - kanlee"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - kanlee"
+        "🇵🇱 PL 01 - kanlee",
+        "🇵🇱 PL 02 - kanlee",
+        "🇵🇱 PL 03 - kanlee",
+        "🇵🇱 PL 04 - kanlee"
       ],
       "url": "https://www.google.com/generate_204"
     },
