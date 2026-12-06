@@ -6,173 +6,111 @@ log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - kanlee
   type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  server: 138.2.6.122
+  port: 10001
+  cipher: aes-128-gcm
+  password: Vk1Zid3Cjybl80vYCWPk/g==
   udp: true
 - name: 🇯🇵 日本 (Japan) 02 - kanlee
-  type: ss
-  server: 8.216.5.230
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 03 - kanlee
-  type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 04 - kanlee
-  type: ss
-  server: 47.245.40.193
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 05 - kanlee
   type: vless
-  server: 104.19.2.56
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+  server: 62.106.70.68
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-dfq.pages.dev
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: proxytunnel-dfq.pages.dev
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 03 - kanlee
+  type: ss
+  server: 172.237.13.73
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: 86d13a1c9e334f6b9e0373de70c51847
+  udp: true
+- name: 🇯🇵 日本 (Japan) 04 - kanlee
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 05 - kanlee
+  type: ss
+  server: 8.216.16.98
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇯🇵 日本 (Japan) 06 - kanlee
   type: ss
-  server: 8.209.249.190
+  server: 8.216.15.30
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 07 - kanlee
-  type: ss
-  server: 47.74.40.243
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  server: storage.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: storage.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: storage.plumstatic.com
 - name: 🇯🇵 日本 (Japan) 08 - kanlee
   type: ss
-  server: 8.216.9.154
+  server: 8.209.198.176
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 09 - kanlee
-  type: ss
-  server: 8.216.6.223
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  server: 62.106.75.37
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🇯🇵 日本 (Japan) 10 - kanlee
   type: ss
-  server: 47.74.17.125
+  server: 8.216.3.160
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 11 - kanlee
-  type: vless
-  server: jl78lp.cf.877774.xyz
-  port: 443
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
+  type: ss
+  server: 8.216.8.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jpa01.gg9901.uk
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: jpa01.gg9901.uk
 - name: 🇯🇵 日本 (Japan) 12 - kanlee
-  type: ss
-  server: 8.216.8.135
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 13 - kanlee
-  type: vless
-  server: 104.19.35.170
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-eab.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-eab.pages.dev
-- name: 🇯🇵 日本 (Japan) 14 - kanlee
-  type: ss
-  server: 8.216.14.14
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 15 - kanlee
-  type: ss
-  server: 8.216.17.52
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 16 - kanlee
-  type: vless
-  server: 104.19.59.238
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-1yf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-1yf.pages.dev
-- name: 🇯🇵 日本 (Japan) 17 - kanlee
-  type: vless
-  server: 172.66.213.104
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4kl.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4kl.pages.dev
-- name: 🇯🇵 日本 (Japan) 18 - kanlee
-  type: ss
-  server: 84.247.155.196
-  port: 443
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  udp: true
-- name: 🇯🇵 日本 (Japan) 19 - kanlee
-  type: ss
-  server: 47.91.2.13
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 20 - kanlee
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -187,35 +125,85 @@ proxies:
     path: /vless
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 21 - kanlee
+- name: 🇯🇵 日本 (Japan) 13 - kanlee
   type: ss
-  server: 8.209.222.150
+  server: 8.216.8.185
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 22 - kanlee
+- name: 🇯🇵 日本 (Japan) 14 - kanlee
+  type: vless
+  server: 104.18.32.1
+  port: 443
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vless.kingdudu.top
+  network: ws
+  ws-opts:
+    path: /vless-cf-ws
+    headers:
+      Host: vless.kingdudu.top
+- name: 🇯🇵 日本 (Japan) 15 - kanlee
+  type: ss
+  server: 8.216.8.135
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 16 - kanlee
   type: ss
   server: 8.216.9.41
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 23 - kanlee
+- name: 🇯🇵 日本 (Japan) 17 - kanlee
   type: ss
-  server: 103.115.18.88
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 0B3jjobcauNj7T9MQvjvls
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 24 - kanlee
+- name: 🇯🇵 日本 (Japan) 18 - kanlee
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 19 - kanlee
   type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  server: 8.209.221.183
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 25 - kanlee
+- name: 🇯🇵 日本 (Japan) 20 - kanlee
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 21 - kanlee
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 22 - kanlee
   type: vless
   server: files2.plumstatic.com
   port: 443
@@ -229,64 +217,14 @@ proxies:
     path: /ws
     headers:
       Host: files2.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 26 - kanlee
+- name: 🇯🇵 日本 (Japan) 23 - kanlee
   type: ss
-  server: 8.216.18.167
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  server: jpa.123069.xyz
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
   udp: true
-- name: 🇯🇵 日本 (Japan) 27 - kanlee
-  type: vless
-  server: 104.19.51.96
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-mbf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-mbf.pages.dev
-- name: 🇯🇵 日本 (Japan) 28 - kanlee
-  type: vless
-  server: 45.76.208.253
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-6sx.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-6sx.pages.dev
-- name: 🇯🇵 日本 (Japan) 29 - kanlee
-  type: ss
-  server: 8.216.8.84
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 30 - kanlee
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 31 - kanlee
+- name: 🇯🇵 日本 (Japan) 24 - kanlee
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -301,41 +239,99 @@ proxies:
     path: /vless
     headers:
       Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 25 - kanlee
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 26 - kanlee
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 27 - kanlee
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 28 - kanlee
+  type: ss
+  server: 8.209.196.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 29 - kanlee
+  type: ss
+  server: 172.237.13.73
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: 86d13a1c9e334f6b9e0373de70c51847
+  udp: true
+- name: 🇯🇵 日本 (Japan) 30 - kanlee
+  type: ss
+  server: 47.91.15.175
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 31 - kanlee
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇯🇵 日本 (Japan) 32 - kanlee
   type: ss
-  server: 8.216.15.55
+  server: 47.74.9.21
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 33 - kanlee
-  type: vless
-  server: storage.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  type: ss
+  server: 8.211.131.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: storage.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: storage.plumstatic.com
 - name: 🇯🇵 日本 (Japan) 34 - kanlee
   type: vless
-  server: storage.plumstatic.com
+  server: jl78lp.cf.877774.xyz
   port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  uuid: 2c366360-0333-4738-9423-6d5b378e3594
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: storage.plumstatic.com
+  servername: jpa01.gg9901.uk
   network: ws
   ws-opts:
-    path: /ws
+    path: /images
     headers:
-      Host: storage.plumstatic.com
+      Host: jpa01.gg9901.uk
 - name: 🇯🇵 日本 (Japan) 35 - kanlee
   type: vless
   server: files2.plumstatic.com
@@ -351,97 +347,27 @@ proxies:
     headers:
       Host: files2.plumstatic.com
 - name: 🇯🇵 日本 (Japan) 36 - kanlee
-  type: vless
-  server: 172.66.214.19
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4de.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4de.pages.dev
 - name: 🇯🇵 日本 (Japan) 37 - kanlee
-  type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: ss
+  server: 8.216.10.204
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - name: 🇯🇵 日本 (Japan) 38 - kanlee
-  type: vless
-  server: 62.106.75.37
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 - name: 🇯🇵 日本 (Japan) 39 - kanlee
-  type: ss
-  server: 47.74.49.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 40 - kanlee
-  type: ss
-  server: 172.237.13.73
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: 86d13a1c9e334f6b9e0373de70c51847
-  udp: true
-- name: 🇯🇵 日本 (Japan) 41 - kanlee
-  type: ss
-  server: 8.209.221.183
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 42 - kanlee
-  type: ss
-  server: 8.216.16.102
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 43 - kanlee
-  type: ss
-  server: 8.216.7.48
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 44 - kanlee
-  type: ss
-  server: 8.211.174.191
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 45 - kanlee
-  type: ss
-  server: ipv4.ap-northeast-1.aws.proxy.moslb.com
-  port: 8087
-  cipher: chacha20-ietf-poly1305
-  password: fuckfuckxjpgfw
-  udp: true
-- name: 🇯🇵 日本 (Japan) 46 - kanlee
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -456,21 +382,7 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 47 - kanlee
-  type: vless
-  server: 104.19.34.83
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-7lu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-7lu.pages.dev
-- name: 🇯🇵 日本 (Japan) 48 - kanlee
+- name: 🇯🇵 日本 (Japan) 40 - kanlee
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -484,47 +396,26 @@ proxies:
   ws-opts:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 49 - kanlee
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 41 - kanlee
   type: ss
-  server: 8.211.129.80
+  server: 8.216.15.55
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 50 - kanlee
-  type: vless
-  server: 104.18.42.2
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-eab.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-eab.pages.dev
-- name: 🇯🇵 日本 (Japan) 51 - kanlee
+- name: 🇯🇵 日本 (Japan) 42 - kanlee
   type: ss
-  server: 8.216.9.142
+  server: 8.216.8.0
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 52 - kanlee
-  type: ss
-  server: 8.216.5.89
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 53 - kanlee
+- name: 🇯🇵 日本 (Japan) 43 - kanlee
   type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
   alterId: 0
   cipher: auto
   udp: true
@@ -532,52 +423,31 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vmess/
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: zoom.us
-- name: 🇯🇵 日本 (Japan) 54 - kanlee
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 44 - kanlee
   type: ss
-  server: 8.216.7.248
+  server: 8.216.11.25
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 55 - kanlee
-  type: vless
-  server: cloudflare.182682.xyz
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-bea.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bea.pages.dev
-- name: 🇯🇵 日本 (Japan) 56 - kanlee
-  type: vless
-  server: 104.17.132.83
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-54m.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-54m.pages.dev
-- name: 🇯🇵 日本 (Japan) 57 - kanlee
+- name: 🇯🇵 日本 (Japan) 45 - kanlee
   type: ss
-  server: 47.91.15.175
+  server: 47.91.2.13
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 58 - kanlee
+- name: 🇯🇵 日本 (Japan) 46 - kanlee
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 47 - kanlee
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -592,112 +462,28 @@ proxies:
     path: /vless
     headers:
       Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 59 - kanlee
-  type: vless
-  server: icook.hk
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-2df.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-2df.pages.dev
-- name: 🇯🇵 日本 (Japan) 60 - kanlee
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 61 - kanlee
+- name: 🇯🇵 日本 (Japan) 48 - kanlee
   type: ss
-  server: 8.209.221.90
+  server: 8.216.6.223
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 62 - kanlee
-  type: vless
-  server: 104.18.47.121
-  port: 2053
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4ue.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4ue.pages.dev
-- name: 🇯🇵 日本 (Japan) 63 - kanlee
-  type: vless
-  server: 104.26.3.242
-  port: 2083
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-bnp.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bnp.pages.dev
-- name: 🇯🇵 日本 (Japan) 64 - kanlee
+- name: 🇯🇵 日本 (Japan) 49 - kanlee
   type: ss
-  server: 8.216.11.25
+  server: 8.216.9.15
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 65 - kanlee
-  type: vless
-  server: 172.66.0.118
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-8u4.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-8u4.pages.dev
-- name: 🇯🇵 日本 (Japan) 66 - kanlee
+- name: 🇯🇵 日本 (Japan) 50 - kanlee
   type: ss
-  server: 8.211.130.59
+  server: 47.74.0.207
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 67 - kanlee
-  type: vless
-  server: 104.16.152.254
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4lx.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4lx.pages.dev
-- name: 🇯🇵 日本 (Japan) 68 - kanlee
+- name: 🇯🇵 日本 (Japan) 51 - kanlee
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -712,84 +498,99 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 69 - kanlee
+- name: 🇯🇵 日本 (Japan) 52 - kanlee
   type: ss
-  server: 8.216.15.30
+  server: 47.91.15.111
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 70 - kanlee
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 71 - kanlee
-  type: ss
-  server: 8.209.245.25
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 72 - kanlee
-  type: ss
-  server: 138.2.6.122
-  port: 10001
-  cipher: aes-128-gcm
-  password: Vk1Zid3Cjybl80vYCWPk/g==
-  udp: true
-- name: 🇯🇵 日本 (Japan) 73 - kanlee
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 74 - kanlee
+- name: 🇯🇵 日本 (Japan) 53 - kanlee
   type: vless
-  server: 104.19.17.17
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+  server: 185.200.66.193
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-3au.pages.dev
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: proxytunnel-3au.pages.dev
-- name: 🇯🇵 日本 (Japan) 75 - kanlee
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 54 - kanlee
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 55 - kanlee
+  type: ss
+  server: 84.247.155.196
+  port: 443
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: 🇯🇵 日本 (Japan) 56 - kanlee
+  type: ss
+  server: 84.247.155.196
+  port: 80
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: 🇯🇵 日本 (Japan) 57 - kanlee
+  type: ss
+  server: 103.115.18.88
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 0B3jjobcauNj7T9MQvjvls
+  udp: true
+- name: 🇯🇵 日本 (Japan) 58 - kanlee
   type: vless
-  server: 172.66.129.216
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+  server: storage.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-4qk.pages.dev
+  servername: storage.plumstatic.com
   network: ws
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: proxytunnel-4qk.pages.dev
-- name: 🇯🇵 日本 (Japan) 76 - kanlee
+      Host: storage.plumstatic.com
+- name: 🇯🇵 日本 (Japan) 59 - kanlee
   type: ss
-  server: 8.216.8.176
+  server: 47.245.40.193
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 77 - kanlee
+- name: 🇯🇵 日本 (Japan) 60 - kanlee
   type: ss
-  server: 8.216.17.19
+  server: 8.216.9.142
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 78 - kanlee
+- name: 🇯🇵 日本 (Japan) 61 - kanlee
+  type: vmess
+  server: 172.111.146.64
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 62 - kanlee
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -804,63 +605,28 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 79 - kanlee
-  type: vless
-  server: ctcc.cloudflare.seeck.cn
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-8u4.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-8u4.pages.dev
-- name: 🇯🇵 日本 (Japan) 80 - kanlee
-  type: vless
-  server: 104.17.175.77
-  port: 2096
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-46z.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-46z.pages.dev
-- name: 🇯🇵 日本 (Japan) 81 - kanlee
+- name: 🇯🇵 日本 (Japan) 63 - kanlee
   type: ss
-  server: 8.216.9.190
+  server: 8.209.253.213
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 82 - kanlee
+- name: 🇯🇵 日本 (Japan) 64 - kanlee
   type: ss
-  server: 84.247.155.196
-  port: 80
+  server: 8.216.7.10
+  port: 6666
   cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
+  password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 83 - kanlee
+- name: 🇯🇵 日本 (Japan) 65 - kanlee
   type: ss
-  server: 8.216.15.46
+  server: 8.216.8.84
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 84 - kanlee
-  type: ss
-  server: 47.91.29.60
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 85 - kanlee
+- name: 🇯🇵 日本 (Japan) 66 - kanlee
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -874,36 +640,28 @@ proxies:
   ws-opts:
     path: /vless
     headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 86 - kanlee
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 67 - kanlee
   type: ss
-  server: 8.216.9.151
+  server: 8.216.16.102
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 87 - kanlee
+- name: 🇯🇵 日本 (Japan) 68 - kanlee
   type: vless
-  server: 168.110.21.56
-  port: 18461
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+  server: 104.16.10.72
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 88 - kanlee
-  type: ss
-  server: 172.237.13.73
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: 86d13a1c9e334f6b9e0373de70c51847
-  udp: true
-- name: 🇯🇵 日本 (Japan) 89 - kanlee
-  type: ss
-  server: 8.216.10.204
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -977,27 +735,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 66 - kanlee
   - 🇯🇵 日本 (Japan) 67 - kanlee
   - 🇯🇵 日本 (Japan) 68 - kanlee
-  - 🇯🇵 日本 (Japan) 69 - kanlee
-  - 🇯🇵 日本 (Japan) 70 - kanlee
-  - 🇯🇵 日本 (Japan) 71 - kanlee
-  - 🇯🇵 日本 (Japan) 72 - kanlee
-  - 🇯🇵 日本 (Japan) 73 - kanlee
-  - 🇯🇵 日本 (Japan) 74 - kanlee
-  - 🇯🇵 日本 (Japan) 75 - kanlee
-  - 🇯🇵 日本 (Japan) 76 - kanlee
-  - 🇯🇵 日本 (Japan) 77 - kanlee
-  - 🇯🇵 日本 (Japan) 78 - kanlee
-  - 🇯🇵 日本 (Japan) 79 - kanlee
-  - 🇯🇵 日本 (Japan) 80 - kanlee
-  - 🇯🇵 日本 (Japan) 81 - kanlee
-  - 🇯🇵 日本 (Japan) 82 - kanlee
-  - 🇯🇵 日本 (Japan) 83 - kanlee
-  - 🇯🇵 日本 (Japan) 84 - kanlee
-  - 🇯🇵 日本 (Japan) 85 - kanlee
-  - 🇯🇵 日本 (Japan) 86 - kanlee
-  - 🇯🇵 日本 (Japan) 87 - kanlee
-  - 🇯🇵 日本 (Japan) 88 - kanlee
-  - 🇯🇵 日本 (Japan) 89 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1071,26 +808,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 66 - kanlee
   - 🇯🇵 日本 (Japan) 67 - kanlee
   - 🇯🇵 日本 (Japan) 68 - kanlee
-  - 🇯🇵 日本 (Japan) 69 - kanlee
-  - 🇯🇵 日本 (Japan) 70 - kanlee
-  - 🇯🇵 日本 (Japan) 71 - kanlee
-  - 🇯🇵 日本 (Japan) 72 - kanlee
-  - 🇯🇵 日本 (Japan) 73 - kanlee
-  - 🇯🇵 日本 (Japan) 74 - kanlee
-  - 🇯🇵 日本 (Japan) 75 - kanlee
-  - 🇯🇵 日本 (Japan) 76 - kanlee
-  - 🇯🇵 日本 (Japan) 77 - kanlee
-  - 🇯🇵 日本 (Japan) 78 - kanlee
-  - 🇯🇵 日本 (Japan) 79 - kanlee
-  - 🇯🇵 日本 (Japan) 80 - kanlee
-  - 🇯🇵 日本 (Japan) 81 - kanlee
-  - 🇯🇵 日本 (Japan) 82 - kanlee
-  - 🇯🇵 日本 (Japan) 83 - kanlee
-  - 🇯🇵 日本 (Japan) 84 - kanlee
-  - 🇯🇵 日本 (Japan) 85 - kanlee
-  - 🇯🇵 日本 (Japan) 86 - kanlee
-  - 🇯🇵 日本 (Japan) 87 - kanlee
-  - 🇯🇵 日本 (Japan) 88 - kanlee
-  - 🇯🇵 日本 (Japan) 89 - kanlee
 rules:
 - MATCH,PROXIES
