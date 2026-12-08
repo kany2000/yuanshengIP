@@ -25,24 +25,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 03 - kanlee
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 04 - kanlee
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
 proxy-groups:
 - name: PROXIES
   type: select
@@ -50,8 +32,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 SC 01 - kanlee
   - 🇸🇨 SC 02 - kanlee
-  - 🇸🇨 SC 03 - kanlee
-  - 🇸🇨 SC 04 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -59,7 +39,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 SC 01 - kanlee
   - 🇸🇨 SC 02 - kanlee
-  - 🇸🇨 SC 03 - kanlee
-  - 🇸🇨 SC 04 - kanlee
 rules:
 - MATCH,PROXIES
