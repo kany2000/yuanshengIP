@@ -13,33 +13,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - kanlee
-  type: vless
-  server: 104.21.39.43
-  port: 2087
-  uuid: 948179c8-6884-4f1d-99dc-2b6c59a083eb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: panel-silence.sukot-d58c2a.workers.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: panel-silence.sukot-d58c2a.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - kanlee
-  - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - kanlee
-  - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - kanlee
 rules:
 - MATCH,PROXIES
