@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 02 - kanlee
   type: vmess
-  server: 151.247.88.8
+  server: 151.247.88.44
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 03 - kanlee
   type: vmess
-  server: 151.247.88.44
+  server: 138.199.55.230
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,8 +36,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.44
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 04 - kanlee
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 05 - kanlee
   type: vmess
   server: 62.93.166.180
   port: 11371
@@ -48,20 +55,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 05 - kanlee
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇸🇪 SE 06 - kanlee
   type: vmess
-  server: 45.159.13.8
+  server: 151.247.88.44
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -71,26 +67,27 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇪 SE 07 - kanlee
-  type: vless
-  server: 104.21.84.217
-  port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ws.holograms.media
-  network: ws
-  ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: ws.holograms.media
+  servername: xmfhlpy.com
 - name: 🇸🇪 SE 08 - kanlee
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.247.88.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇪 SE 09 - kanlee
   type: ss
   server: 45.159.13.9
@@ -111,17 +108,6 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 11 - kanlee
   type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 12 - kanlee
-  type: vmess
   server: 151.247.88.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -130,26 +116,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 13 - kanlee
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 14 - kanlee
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 15 - kanlee
+  servername: 151.247.88.8
+- name: 🇸🇪 SE 12 - kanlee
   type: vmess
   server: 151.247.88.44
   port: 1270
@@ -159,7 +127,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.247.88.44
 proxy-groups:
 - name: PROXIES
   type: select
@@ -177,9 +145,6 @@ proxy-groups:
   - 🇸🇪 SE 10 - kanlee
   - 🇸🇪 SE 11 - kanlee
   - 🇸🇪 SE 12 - kanlee
-  - 🇸🇪 SE 13 - kanlee
-  - 🇸🇪 SE 14 - kanlee
-  - 🇸🇪 SE 15 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -197,8 +162,5 @@ proxy-groups:
   - 🇸🇪 SE 10 - kanlee
   - 🇸🇪 SE 11 - kanlee
   - 🇸🇪 SE 12 - kanlee
-  - 🇸🇪 SE 13 - kanlee
-  - 🇸🇪 SE 14 - kanlee
-  - 🇸🇪 SE 15 - kanlee
 rules:
 - MATCH,PROXIES
