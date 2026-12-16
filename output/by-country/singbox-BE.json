@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - kanlee",
+        "🇧🇪 BE 02 - kanlee",
+        "🇧🇪 BE 03 - kanlee",
+        "🇧🇪 BE 04 - kanlee",
+        "🇧🇪 BE 05 - kanlee",
+        "🇧🇪 BE 06 - kanlee",
+        "🇧🇪 BE 07 - kanlee",
+        "🇧🇪 BE 08 - kanlee",
+        "🇧🇪 BE 09 - kanlee",
+        "🇧🇪 BE 10 - kanlee",
+        "🇧🇪 BE 11 - kanlee",
+        "🇧🇪 BE 12 - kanlee",
+        "🇧🇪 BE 13 - kanlee",
+        "🇧🇪 BE 14 - kanlee",
+        "🇧🇪 BE 15 - kanlee",
+        "🇧🇪 BE 16 - kanlee"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - kanlee",
+        "🇧🇪 BE 02 - kanlee",
+        "🇧🇪 BE 03 - kanlee",
+        "🇧🇪 BE 04 - kanlee",
+        "🇧🇪 BE 05 - kanlee",
+        "🇧🇪 BE 06 - kanlee",
+        "🇧🇪 BE 07 - kanlee",
+        "🇧🇪 BE 08 - kanlee",
+        "🇧🇪 BE 09 - kanlee",
+        "🇧🇪 BE 10 - kanlee",
+        "🇧🇪 BE 11 - kanlee",
+        "🇧🇪 BE 12 - kanlee",
+        "🇧🇪 BE 13 - kanlee",
+        "🇧🇪 BE 14 - kanlee",
+        "🇧🇪 BE 15 - kanlee",
+        "🇧🇪 BE 16 - kanlee"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

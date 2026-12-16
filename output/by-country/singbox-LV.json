@@ -6,14 +6,34 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 LV 01 - kanlee"
+        "🇱🇻 LV 01 - kanlee",
+        "🇱🇻 LV 02 - kanlee",
+        "🇱🇻 LV 03 - kanlee",
+        "🇱🇻 LV 04 - kanlee",
+        "🇱🇻 LV 05 - kanlee",
+        "🇱🇻 LV 06 - kanlee",
+        "🇱🇻 LV 07 - kanlee",
+        "🇱🇻 LV 08 - kanlee",
+        "🇱🇻 LV 09 - kanlee",
+        "🇱🇻 LV 10 - kanlee",
+        "🇱🇻 LV 11 - kanlee"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - kanlee"
+        "🇱🇻 LV 01 - kanlee",
+        "🇱🇻 LV 02 - kanlee",
+        "🇱🇻 LV 03 - kanlee",
+        "🇱🇻 LV 04 - kanlee",
+        "🇱🇻 LV 05 - kanlee",
+        "🇱🇻 LV 06 - kanlee",
+        "🇱🇻 LV 07 - kanlee",
+        "🇱🇻 LV 08 - kanlee",
+        "🇱🇻 LV 09 - kanlee",
+        "🇱🇻 LV 10 - kanlee",
+        "🇱🇻 LV 11 - kanlee"
       ],
       "url": "https://www.google.com/generate_204"
     },

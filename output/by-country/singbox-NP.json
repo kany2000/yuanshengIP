@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - kanlee",
+        "🇳🇵 NP 02 - kanlee",
+        "🇳🇵 NP 03 - kanlee",
+        "🇳🇵 NP 04 - kanlee",
+        "🇳🇵 NP 05 - kanlee",
+        "🇳🇵 NP 06 - kanlee",
+        "🇳🇵 NP 07 - kanlee",
+        "🇳🇵 NP 08 - kanlee"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - kanlee",
+        "🇳🇵 NP 02 - kanlee",
+        "🇳🇵 NP 03 - kanlee",
+        "🇳🇵 NP 04 - kanlee",
+        "🇳🇵 NP 05 - kanlee",
+        "🇳🇵 NP 06 - kanlee",
+        "🇳🇵 NP 07 - kanlee",
+        "🇳🇵 NP 08 - kanlee"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
