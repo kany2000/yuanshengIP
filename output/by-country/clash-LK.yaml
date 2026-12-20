@@ -5,19 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - kanlee
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 02 - kanlee
   type: vless
-  server: 104.18.20.69
+  server: 172.67.68.157
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -28,18 +17,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 03 - kanlee
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 04 - kanlee
+- name: 🇱🇰 LK 02 - kanlee
   type: vless
   server: 104.16.148.244
   port: 8080
@@ -52,6 +30,30 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 LK 03 - kanlee
+  type: vless
+  server: 172.67.66.177
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 04 - kanlee
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇰 LK 05 - kanlee
   type: vmess
   server: 158.173.246.98
@@ -65,7 +67,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 06 - kanlee
   type: vless
-  server: 104.24.196.20
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -77,17 +79,6 @@ proxies:
     headers:
       Host: free.nadun.store
 - name: 🇱🇰 LK 07 - kanlee
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 08 - kanlee
   type: vless
   server: 104.26.12.31
   port: 8080
@@ -100,33 +91,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 09 - kanlee
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 10 - kanlee
-  type: vless
-  server: 172.67.68.157
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 11 - kanlee
+- name: 🇱🇰 LK 08 - kanlee
   type: vless
   server: 104.16.148.244
   port: 8080
@@ -139,20 +104,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 12 - kanlee
-  type: vless
-  server: 104.16.6.70
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 13 - kanlee
+- name: 🇱🇰 LK 09 - kanlee
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -163,6 +115,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 10 - kanlee
+  type: vless
+  server: 104.24.197.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
@@ -178,9 +143,6 @@ proxy-groups:
   - 🇱🇰 LK 08 - kanlee
   - 🇱🇰 LK 09 - kanlee
   - 🇱🇰 LK 10 - kanlee
-  - 🇱🇰 LK 11 - kanlee
-  - 🇱🇰 LK 12 - kanlee
-  - 🇱🇰 LK 13 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -196,8 +158,5 @@ proxy-groups:
   - 🇱🇰 LK 08 - kanlee
   - 🇱🇰 LK 09 - kanlee
   - 🇱🇰 LK 10 - kanlee
-  - 🇱🇰 LK 11 - kanlee
-  - 🇱🇰 LK 12 - kanlee
-  - 🇱🇰 LK 13 - kanlee
 rules:
 - MATCH,PROXIES
