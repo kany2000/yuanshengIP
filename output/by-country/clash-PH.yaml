@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 04 - kanlee
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -94,8 +94,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 09 - kanlee
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -125,17 +125,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 12 - kanlee
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -152,7 +141,6 @@ proxy-groups:
   - 🇵🇭 PH 09 - kanlee
   - 🇵🇭 PH 10 - kanlee
   - 🇵🇭 PH 11 - kanlee
-  - 🇵🇭 PH 12 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -169,6 +157,5 @@ proxy-groups:
   - 🇵🇭 PH 09 - kanlee
   - 🇵🇭 PH 10 - kanlee
   - 🇵🇭 PH 11 - kanlee
-  - 🇵🇭 PH 12 - kanlee
 rules:
 - MATCH,PROXIES
