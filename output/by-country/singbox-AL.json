@@ -6,22 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - kanlee",
-        "🇦🇱 AL 02 - kanlee",
-        "🇦🇱 AL 03 - kanlee",
-        "🇦🇱 AL 04 - kanlee",
-        "🇦🇱 AL 05 - kanlee"
+        "🇦🇱 AL 01 - kanlee"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - kanlee",
-        "🇦🇱 AL 02 - kanlee",
-        "🇦🇱 AL 03 - kanlee",
-        "🇦🇱 AL 04 - kanlee",
-        "🇦🇱 AL 05 - kanlee"
+        "🇦🇱 AL 01 - kanlee"
       ],
       "url": "https://www.google.com/generate_204"
     },

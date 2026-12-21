@@ -13,6 +13,17 @@ proxies:
   udp: true
 - name: 🇮🇩 ID 02 - kanlee
   type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 03 - kanlee
+  type: vmess
   server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -21,8 +32,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 03 - kanlee
+  servername: ''
+- name: 🇮🇩 ID 04 - kanlee
   type: vmess
   server: 87.229.48.8
   port: 1270
@@ -33,17 +44,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 04 - kanlee
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇮🇩 ID 05 - kanlee
   type: vmess
   server: 87.229.48.6
@@ -68,8 +68,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 07 - kanlee
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -79,8 +79,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 08 - kanlee
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -98,52 +98,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 10 - kanlee
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: None
-- name: 🇮🇩 ID 11 - kanlee
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 12 - kanlee
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 13 - kanlee
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 14 - kanlee
+- name: 🇮🇩 ID 10 - kanlee
   type: vmess
   server: 87.229.48.8
   port: 1270
@@ -169,10 +125,6 @@ proxy-groups:
   - 🇮🇩 ID 08 - kanlee
   - 🇮🇩 ID 09 - kanlee
   - 🇮🇩 ID 10 - kanlee
-  - 🇮🇩 ID 11 - kanlee
-  - 🇮🇩 ID 12 - kanlee
-  - 🇮🇩 ID 13 - kanlee
-  - 🇮🇩 ID 14 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -188,9 +140,5 @@ proxy-groups:
   - 🇮🇩 ID 08 - kanlee
   - 🇮🇩 ID 09 - kanlee
   - 🇮🇩 ID 10 - kanlee
-  - 🇮🇩 ID 11 - kanlee
-  - 🇮🇩 ID 12 - kanlee
-  - 🇮🇩 ID 13 - kanlee
-  - 🇮🇩 ID 14 - kanlee
 rules:
 - MATCH,PROXIES

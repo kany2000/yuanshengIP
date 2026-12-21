@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇸 RS 01 - kanlee",
-        "🇷🇸 RS 02 - kanlee"
+        "🇷🇸 RS 01 - kanlee"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇸 RS 01 - kanlee",
-        "🇷🇸 RS 02 - kanlee"
+        "🇷🇸 RS 01 - kanlee"
       ],
       "url": "https://www.google.com/generate_204"
     },
