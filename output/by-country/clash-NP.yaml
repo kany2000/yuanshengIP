@@ -5,9 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - kanlee
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 02 - kanlee
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -15,13 +22,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 02 - kanlee
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇳🇵 NP 03 - kanlee
   type: vmess
   server: 147.136.86.6
@@ -32,14 +32,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 04 - kanlee
-  type: ss
-  server: 147.136.86.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇳🇵 NP 05 - kanlee
   type: vmess
   server: 147.136.86.8
@@ -53,8 +57,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇳🇵 NP 06 - kanlee
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -64,103 +68,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 07 - kanlee
   type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 08 - kanlee
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 09 - kanlee
-  type: vmess
   server: 147.136.86.8
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 10 - kanlee
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 11 - kanlee
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 12 - kanlee
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 13 - kanlee
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 14 - kanlee
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 15 - kanlee
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 16 - kanlee
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -180,15 +89,6 @@ proxy-groups:
   - 🇳🇵 NP 05 - kanlee
   - 🇳🇵 NP 06 - kanlee
   - 🇳🇵 NP 07 - kanlee
-  - 🇳🇵 NP 08 - kanlee
-  - 🇳🇵 NP 09 - kanlee
-  - 🇳🇵 NP 10 - kanlee
-  - 🇳🇵 NP 11 - kanlee
-  - 🇳🇵 NP 12 - kanlee
-  - 🇳🇵 NP 13 - kanlee
-  - 🇳🇵 NP 14 - kanlee
-  - 🇳🇵 NP 15 - kanlee
-  - 🇳🇵 NP 16 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -201,14 +101,5 @@ proxy-groups:
   - 🇳🇵 NP 05 - kanlee
   - 🇳🇵 NP 06 - kanlee
   - 🇳🇵 NP 07 - kanlee
-  - 🇳🇵 NP 08 - kanlee
-  - 🇳🇵 NP 09 - kanlee
-  - 🇳🇵 NP 10 - kanlee
-  - 🇳🇵 NP 11 - kanlee
-  - 🇳🇵 NP 12 - kanlee
-  - 🇳🇵 NP 13 - kanlee
-  - 🇳🇵 NP 14 - kanlee
-  - 🇳🇵 NP 15 - kanlee
-  - 🇳🇵 NP 16 - kanlee
 rules:
 - MATCH,PROXIES

@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇷 AR 01 - kanlee",
-        "🇦🇷 AR 02 - kanlee",
-        "🇦🇷 AR 03 - kanlee"
+        "🇦🇷 AR 01 - kanlee"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇷 AR 01 - kanlee",
-        "🇦🇷 AR 02 - kanlee",
-        "🇦🇷 AR 03 - kanlee"
+        "🇦🇷 AR 01 - kanlee"
       ],
       "url": "https://www.google.com/generate_204"
     },

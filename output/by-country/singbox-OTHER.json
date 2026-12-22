@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇬 NG 01 - kanlee",
-        "🇳🇬 NG 02 - kanlee"
+        "🌐 其他地区 (Other) 01 - kanlee",
+        "🌐 其他地区 (Other) 02 - kanlee"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇬 NG 01 - kanlee",
-        "🇳🇬 NG 02 - kanlee"
+        "🌐 其他地区 (Other) 01 - kanlee",
+        "🌐 其他地区 (Other) 02 - kanlee"
       ],
       "url": "https://www.google.com/generate_204"
     },
