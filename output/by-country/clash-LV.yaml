@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - kanlee
   type: vmess
-  server: 87.82.206.6
+  server: 87.82.206.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.6
+  servername: None
 - name: 🇱🇻 LV 02 - kanlee
   type: vmess
   server: 87.82.206.6
@@ -28,8 +28,8 @@ proxies:
   servername: None
 - name: 🇱🇻 LV 03 - kanlee
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,30 +39,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇱🇻 LV 04 - kanlee
   type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇱🇻 LV 05 - kanlee
-  type: vmess
   server: 87.82.206.17
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇱🇻 LV 06 - kanlee
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -70,28 +48,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇻 LV 07 - kanlee
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 08 - kanlee
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,10 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - kanlee
   - 🇱🇻 LV 03 - kanlee
   - 🇱🇻 LV 04 - kanlee
-  - 🇱🇻 LV 05 - kanlee
-  - 🇱🇻 LV 06 - kanlee
-  - 🇱🇻 LV 07 - kanlee
-  - 🇱🇻 LV 08 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,9 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - kanlee
   - 🇱🇻 LV 03 - kanlee
   - 🇱🇻 LV 04 - kanlee
-  - 🇱🇻 LV 05 - kanlee
-  - 🇱🇻 LV 06 - kanlee
-  - 🇱🇻 LV 07 - kanlee
-  - 🇱🇻 LV 08 - kanlee
 rules:
 - MATCH,PROXIES
