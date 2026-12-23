@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - kanlee
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 02 - kanlee
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 03 - kanlee
   type: vmess
   server: 95.134.118.15
   port: 11371
@@ -33,6 +15,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇱🇰 LK 02 - kanlee
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 03 - kanlee
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇱🇰 LK 04 - kanlee
   type: vmess
   server: 95.134.118.15
@@ -46,7 +50,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 05 - kanlee
   type: vmess
-  server: 95.134.118.15
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -67,13 +71,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 07 - kanlee
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 08 - kanlee
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -84,7 +81,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 09 - kanlee
+- name: 🇱🇰 LK 08 - kanlee
   type: vmess
   server: 95.134.118.15
   port: 11371
@@ -95,32 +92,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇰 LK 10 - kanlee
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇱🇰 LK 09 - kanlee
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 11 - kanlee
+- name: 🇱🇰 LK 10 - kanlee
   type: vmess
   server: 95.134.118.15
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 12 - kanlee
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -143,8 +125,6 @@ proxy-groups:
   - 🇱🇰 LK 08 - kanlee
   - 🇱🇰 LK 09 - kanlee
   - 🇱🇰 LK 10 - kanlee
-  - 🇱🇰 LK 11 - kanlee
-  - 🇱🇰 LK 12 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -160,7 +140,5 @@ proxy-groups:
   - 🇱🇰 LK 08 - kanlee
   - 🇱🇰 LK 09 - kanlee
   - 🇱🇰 LK 10 - kanlee
-  - 🇱🇰 LK 11 - kanlee
-  - 🇱🇰 LK 12 - kanlee
 rules:
 - MATCH,PROXIES
