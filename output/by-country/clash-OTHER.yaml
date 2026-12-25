@@ -5,107 +5,60 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - kanlee
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
 - name: 🌐 其他地区 (Other) 02 - kanlee
   type: vless
-  server: 162.159.249.219
+  server: 172.64.149.65
   port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: shazam.wbciran.com
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
   network: ws
   ws-opts:
-    path: /trn7TJz
+    path: /
     headers:
-      Host: shazam.wbciran.com
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
 - name: 🌐 其他地区 (Other) 03 - kanlee
   type: vless
-  server: 104.19.0.1
+  server: cu.877774.xyz
   port: 443
-  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: orc.a56.me
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /
     headers:
-      Host: orc.a56.me
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 04 - kanlee
   type: vless
-  server: 172.67.156.147
+  server: 104.18.40.199
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /
     headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 05 - kanlee
-  type: vmess
-  server: 104.16.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 06 - kanlee
-  type: vmess
-  server: 104.21.80.180
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 07 - kanlee
-  type: vless
-  server: 104.21.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -115,9 +68,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - kanlee
   - 🌐 其他地区 (Other) 03 - kanlee
   - 🌐 其他地区 (Other) 04 - kanlee
-  - 🌐 其他地区 (Other) 05 - kanlee
-  - 🌐 其他地区 (Other) 06 - kanlee
-  - 🌐 其他地区 (Other) 07 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -127,8 +77,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - kanlee
   - 🌐 其他地区 (Other) 03 - kanlee
   - 🌐 其他地区 (Other) 04 - kanlee
-  - 🌐 其他地区 (Other) 05 - kanlee
-  - 🌐 其他地区 (Other) 06 - kanlee
-  - 🌐 其他地区 (Other) 07 - kanlee
 rules:
 - MATCH,PROXIES
