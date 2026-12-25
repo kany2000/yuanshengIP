@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - kanlee
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
 - name: 🇧🇷 BR 02 - kanlee
   type: vmess
   server: 151.244.213.24
@@ -21,77 +25,211 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.24
+  servername: ''
 - name: 🇧🇷 BR 03 - kanlee
+  type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.26
+- name: 🇧🇷 BR 04 - kanlee
   type: ss
   server: 151.244.213.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 04 - kanlee
+- name: 🇧🇷 BR 05 - kanlee
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 06 - kanlee
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 07 - kanlee
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 08 - kanlee
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 09 - kanlee
+  type: vmess
+  server: 151.244.213.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 10 - kanlee
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 11 - kanlee
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 12 - kanlee
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 13 - kanlee
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 14 - kanlee
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 15 - kanlee
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 16 - kanlee
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.35
+- name: 🇧🇷 BR 17 - kanlee
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 18 - kanlee
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 19 - kanlee
+  type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.26
+- name: 🇧🇷 BR 20 - kanlee
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 21 - kanlee
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 22 - kanlee
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 23 - kanlee
   type: ss
   server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 05 - kanlee
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 06 - kanlee
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 07 - kanlee
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 08 - kanlee
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 09 - kanlee
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 10 - kanlee
+- name: 🇧🇷 BR 24 - kanlee
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -102,29 +240,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.42
-- name: 🇧🇷 BR 11 - kanlee
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇧🇷 BR 25 - kanlee
+  type: ss
+  server: 103.14.27.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 12 - kanlee
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.24
-- name: 🇧🇷 BR 13 - kanlee
+- name: 🇧🇷 BR 26 - kanlee
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -135,20 +258,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 14 - kanlee
-  type: ss
-  server: 103.14.27.77
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 15 - kanlee
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -169,6 +278,17 @@ proxy-groups:
   - 🇧🇷 BR 13 - kanlee
   - 🇧🇷 BR 14 - kanlee
   - 🇧🇷 BR 15 - kanlee
+  - 🇧🇷 BR 16 - kanlee
+  - 🇧🇷 BR 17 - kanlee
+  - 🇧🇷 BR 18 - kanlee
+  - 🇧🇷 BR 19 - kanlee
+  - 🇧🇷 BR 20 - kanlee
+  - 🇧🇷 BR 21 - kanlee
+  - 🇧🇷 BR 22 - kanlee
+  - 🇧🇷 BR 23 - kanlee
+  - 🇧🇷 BR 24 - kanlee
+  - 🇧🇷 BR 25 - kanlee
+  - 🇧🇷 BR 26 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -189,5 +309,16 @@ proxy-groups:
   - 🇧🇷 BR 13 - kanlee
   - 🇧🇷 BR 14 - kanlee
   - 🇧🇷 BR 15 - kanlee
+  - 🇧🇷 BR 16 - kanlee
+  - 🇧🇷 BR 17 - kanlee
+  - 🇧🇷 BR 18 - kanlee
+  - 🇧🇷 BR 19 - kanlee
+  - 🇧🇷 BR 20 - kanlee
+  - 🇧🇷 BR 21 - kanlee
+  - 🇧🇷 BR 22 - kanlee
+  - 🇧🇷 BR 23 - kanlee
+  - 🇧🇷 BR 24 - kanlee
+  - 🇧🇷 BR 25 - kanlee
+  - 🇧🇷 BR 26 - kanlee
 rules:
 - MATCH,PROXIES
