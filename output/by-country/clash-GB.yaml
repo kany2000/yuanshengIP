@@ -6,7 +6,25 @@ log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - kanlee
   type: vmess
-  server: 158.173.134.208
+  server: 87.83.1.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇬🇧 英国 (United Kingdom) 02 - kanlee
+  type: ss
+  server: 142.202.51.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 03 - kanlee
+  type: vmess
+  server: 149.7.16.228
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,8 +32,80 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 04 - kanlee
+  type: ss
+  server: 149.7.16.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 05 - kanlee
+  type: ss
+  server: 38.114.120.125
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 06 - kanlee
+  type: ss
+  server: 38.114.120.191
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 07 - kanlee
+  type: ss
+  server: 198.244.167.155
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 08 - kanlee
+  type: vmess
+  server: 149.7.16.30
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 09 - kanlee
+  type: vmess
+  server: 149.7.16.240
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 10 - kanlee
+  type: vmess
+  server: 87.85.245.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 02 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 11 - kanlee
+  type: vmess
+  server: 87.82.61.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.60
+- name: 🇬🇧 英国 (United Kingdom) 12 - kanlee
   type: vless
   server: 51.24.252.205
   port: 443
@@ -29,171 +119,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
     headers:
       Host: 51.24.252.205
-- name: 🇬🇧 英国 (United Kingdom) 03 - kanlee
-  type: vmess
-  server: 38.114.120.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 04 - kanlee
-  type: vmess
-  server: 87.82.61.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.24
-- name: 🇬🇧 英国 (United Kingdom) 05 - kanlee
-  type: vmess
-  server: 87.82.61.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 06 - kanlee
-  type: vmess
-  server: 87.82.61.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 07 - kanlee
-  type: vmess
-  server: 149.7.16.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 08 - kanlee
-  type: ss
-  server: 172.99.190.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 09 - kanlee
-  type: ss
-  server: 172.99.190.21
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 10 - kanlee
-  type: ss
-  server: 142.202.51.30
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 11 - kanlee
-  type: vmess
-  server: 87.82.61.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 12 - kanlee
-  type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇬🇧 英国 (United Kingdom) 13 - kanlee
-  type: ss
-  server: 149.7.16.66
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 14 - kanlee
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 15 - kanlee
-  type: ss
-  server: 66.163.117.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 16 - kanlee
-  type: ss
-  server: 149.7.16.30
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 17 - kanlee
-  type: vmess
-  server: 87.82.61.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.60
-- name: 🇬🇧 英国 (United Kingdom) 18 - kanlee
-  type: vmess
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🇬🇧 英国 (United Kingdom) 19 - kanlee
-  type: vmess
-  server: 149.7.16.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 20 - kanlee
   type: vmess
   server: 87.83.1.8
   port: 1270
@@ -204,37 +130,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 21 - kanlee
-  type: vless
-  server: 51.24.252.205
-  port: 443
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+- name: 🇬🇧 英国 (United Kingdom) 14 - kanlee
+  type: vmess
+  server: 87.83.1.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aws94-bffb.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-    headers:
-      Host: '%2F%3FTELEGRAM--BYA--CHANEL---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM---%40V2ray_AM'
-- name: 🇬🇧 英国 (United Kingdom) 22 - kanlee
-  type: ss
-  server: 158.173.134.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 23 - kanlee
-  type: ss
-  server: 172.99.190.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 24 - kanlee
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 15 - kanlee
   type: vmess
-  server: 87.85.245.8
+  server: 87.85.245.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.85.245.6
+- name: 🇬🇧 英国 (United Kingdom) 16 - kanlee
+  type: vmess
+  server: 87.82.61.125
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -242,15 +162,27 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.85.245.8
-- name: 🇬🇧 英国 (United Kingdom) 25 - kanlee
-  type: ss
-  server: 198.244.178.215
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  servername: 87.82.61.125
+- name: 🇬🇧 英国 (United Kingdom) 17 - kanlee
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 26 - kanlee
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 18 - kanlee
+  type: vmess
+  server: 212.135.82.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 19 - kanlee
   type: vless
   server: 201.24.113.15
   port: 7443
@@ -264,28 +196,7 @@ proxies:
     path: /api
     headers:
       Host: rockdash113.argonaft2.online
-- name: 🇬🇧 英国 (United Kingdom) 27 - kanlee
-  type: ss
-  server: 82.38.31.185
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 28 - kanlee
-  type: ss
-  server: 142.202.51.120
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 29 - kanlee
-  type: ss
-  server: 172.99.190.240
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 30 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 20 - kanlee
   type: vmess
   server: 87.82.61.98
   port: 1270
@@ -296,17 +207,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.61.98
-- name: 🇬🇧 英国 (United Kingdom) 31 - kanlee
-  type: ss
-  server: 172.99.190.111
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 32 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 21 - kanlee
   type: vmess
-  server: 87.82.61.17
-  port: 1270
+  server: 87.82.61.114
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -314,52 +218,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 33 - kanlee
-  type: ss
-  server: 172.99.190.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 34 - kanlee
-  type: ss
-  server: 38.114.120.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 35 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 22 - kanlee
   type: vmess
-  server: 87.82.61.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 36 - kanlee
-  type: ss
-  server: 149.7.16.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 37 - kanlee
-  type: vmess
-  server: 212.135.83.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 38 - kanlee
-  type: vmess
-  server: 83.245.45.8
+  server: 87.85.245.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -367,48 +228,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 39 - kanlee
-  type: vmess
-  server: 87.82.61.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.6
-- name: 🇬🇧 英国 (United Kingdom) 40 - kanlee
-  type: vmess
-  server: 87.82.61.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.71
-- name: 🇬🇧 英国 (United Kingdom) 41 - kanlee
-  type: ss
-  server: 149.7.16.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 42 - kanlee
-  type: vmess
-  server: 87.85.245.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.85.245.6
-- name: 🇬🇧 英国 (United Kingdom) 43 - kanlee
+  servername: 87.85.245.8
+- name: 🇬🇧 英国 (United Kingdom) 23 - kanlee
   type: vmess
   server: 149.7.16.228
   port: 1270
@@ -419,241 +240,120 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 44 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 24 - kanlee
   type: ss
-  server: 57.129.130.176
+  server: 172.99.190.111
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 45 - kanlee
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- name: 🇬🇧 英国 (United Kingdom) 25 - kanlee
+  type: ss
+  server: 172.99.190.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 46 - kanlee
-  type: vless
-  server: 51.24.252.205
-  port: 443
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws94-bffb.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-    headers:
-      Host: 51.24.252.205
-- name: 🇬🇧 英国 (United Kingdom) 47 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 26 - kanlee
   type: vmess
-  server: 87.83.1.24
-  port: 11371
+  server: 158.173.134.208
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.1.24
-- name: 🇬🇧 英国 (United Kingdom) 48 - kanlee
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 27 - kanlee
   type: ss
-  server: 198.244.213.46
+  server: 38.114.120.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 49 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 28 - kanlee
   type: ss
   server: 141.98.101.182
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 50 - kanlee
-  type: vmess
-  server: 87.82.61.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.125
-- name: 🇬🇧 英国 (United Kingdom) 51 - kanlee
-  type: ss
-  server: 142.202.51.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 52 - kanlee
-  type: ss
-  server: 38.114.120.125
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 53 - kanlee
-  type: vmess
-  server: 38.114.120.181
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 54 - kanlee
-  type: vmess
-  server: 149.7.16.30
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 55 - kanlee
-  type: ss
-  server: 172.99.190.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 56 - kanlee
-  type: vless
-  server: 51.24.252.205
-  port: 443
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws94-bffb.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-    headers:
-      Host: 51.24.252.205
-- name: 🇬🇧 英国 (United Kingdom) 57 - kanlee
-  type: ss
-  server: 38.114.120.191
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 58 - kanlee
-  type: vmess
-  server: 87.82.61.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 59 - kanlee
-  type: ss
-  server: 142.202.51.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 60 - kanlee
-  type: ss
-  server: 38.114.120.125
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 61 - kanlee
-  type: vmess
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 57.129.132.223
-- name: 🇬🇧 英国 (United Kingdom) 62 - kanlee
-  type: ss
-  server: 38.114.120.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 63 - kanlee
-  type: ss
-  server: 149.7.16.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 64 - kanlee
-  type: vmess
-  server: 87.82.61.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 65 - kanlee
-  type: vmess
-  server: 87.82.61.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.17
-- name: 🇬🇧 英国 (United Kingdom) 66 - kanlee
-  type: vmess
-  server: 87.83.1.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 67 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 29 - kanlee
   type: ss
   server: 172.99.190.221
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 68 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 30 - kanlee
   type: vmess
-  server: 149.7.16.66
-  port: 1270
+  server: 87.82.61.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 69 - kanlee
+  servername: 87.82.61.6
+- name: 🇬🇧 英国 (United Kingdom) 31 - kanlee
+  type: vless
+  server: 201.24.113.15
+  port: 7443
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: rockdash113.argonaft2.online
+  network: ws
+  ws-opts:
+    path: /api
+    headers:
+      Host: rockdash113.argonaft2.online
+- name: 🇬🇧 英国 (United Kingdom) 32 - kanlee
+  type: ss
+  server: 38.114.120.160
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 33 - kanlee
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 34 - kanlee
+  type: ss
+  server: 172.99.190.137
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 35 - kanlee
+  type: ss
+  server: 172.99.190.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 36 - kanlee
+  type: vless
+  server: 185.193.29.123
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: notls.lukongtou.eu.org
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+- name: 🇬🇧 英国 (United Kingdom) 37 - kanlee
   type: vless
   server: 51.24.252.205
   port: 443
@@ -667,211 +367,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
     headers:
       Host: 51.24.252.205
-- name: 🇬🇧 英国 (United Kingdom) 70 - kanlee
-  type: vmess
-  server: 87.82.61.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.35
-- name: 🇬🇧 英国 (United Kingdom) 71 - kanlee
-  type: ss
-  server: 172.99.190.137
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 72 - kanlee
-  type: vmess
-  server: 87.83.1.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇬🇧 英国 (United Kingdom) 73 - kanlee
-  type: ss
-  server: 172.99.190.252
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 74 - kanlee
-  type: vmess
-  server: 87.82.61.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.87
-- name: 🇬🇧 英国 (United Kingdom) 75 - kanlee
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 76 - kanlee
-  type: vmess
-  server: 87.83.1.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.1.8
-- name: 🇬🇧 英国 (United Kingdom) 77 - kanlee
-  type: ss
-  server: 142.202.51.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 78 - kanlee
-  type: ss
-  server: 38.114.120.160
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 79 - kanlee
-  type: vmess
-  server: 87.82.61.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 80 - kanlee
-  type: ss
-  server: 198.244.202.140
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 81 - kanlee
-  type: ss
-  server: 198.244.202.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 82 - kanlee
-  type: vmess
-  server: 87.82.61.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.69
-- name: 🇬🇧 英国 (United Kingdom) 83 - kanlee
-  type: ss
-  server: 142.202.51.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 84 - kanlee
-  type: ss
-  server: 38.114.120.100
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 85 - kanlee
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 86 - kanlee
-  type: ss
-  server: 172.99.190.19
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 87 - kanlee
-  type: ss
-  server: 38.114.120.41
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 88 - kanlee
-  type: ss
-  server: 172.99.190.252
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 89 - kanlee
-  type: vmess
-  server: 149.7.16.32
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 90 - kanlee
-  type: ss
-  server: 198.244.167.155
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 91 - kanlee
-  type: vmess
-  server: 38.114.120.100
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 92 - kanlee
-  type: vmess
-  server: 212.135.82.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 93 - kanlee
-  type: ss
-  server: 172.99.190.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 94 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 38 - kanlee
   type: vmess
   server: 87.82.61.24
   port: 11371
@@ -882,20 +378,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 95 - kanlee
-  type: vmess
-  server: 158.173.134.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇬🇧 英国 (United Kingdom) 39 - kanlee
+  type: ss
+  server: 87.82.61.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.134.208
-- name: 🇬🇧 英国 (United Kingdom) 96 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 40 - kanlee
+  type: ss
+  server: 149.7.16.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 41 - kanlee
   type: vmess
-  server: 87.83.1.6
+  server: 87.82.61.87
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -903,21 +402,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 97 - kanlee
+  servername: 87.82.61.87
+- name: 🇬🇧 英国 (United Kingdom) 42 - kanlee
   type: vmess
-  server: 87.85.245.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 98 - kanlee
-  type: vmess
-  server: 149.7.16.241
+  server: 87.82.61.125
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -926,14 +414,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 99 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 43 - kanlee
+  type: vmess
+  server: 87.82.61.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 44 - kanlee
   type: ss
-  server: 38.114.120.15
+  server: 198.244.212.134
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 100 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 45 - kanlee
+  type: ss
+  server: 57.129.130.176
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 46 - kanlee
   type: vmess
   server: 172.99.190.137
   port: 11371
@@ -944,41 +450,63 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 101 - kanlee
-  type: ss
-  server: 87.82.61.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 47 - kanlee
+  type: vless
+  server: 162.159.153.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 102 - kanlee
-  type: ss
-  server: 172.99.190.13
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 103 - kanlee
-  type: ss
-  server: 158.173.134.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 104 - kanlee
+  tls: true
+  skip-cert-verify: true
+  servername: rayan-007.maxima.dpdns.org
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rayan-007.maxima.dpdns.org
+- name: 🇬🇧 英国 (United Kingdom) 48 - kanlee
   type: vmess
-  server: 83.245.45.8
-  port: 1270
+  server: 87.83.1.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 83.245.45.8
-- name: 🇬🇧 英国 (United Kingdom) 105 - kanlee
+  servername: 87.83.1.24
+- name: 🇬🇧 英国 (United Kingdom) 49 - kanlee
+  type: vless
+  server: 172.66.44.124
+  port: 8443
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- name: 🇬🇧 英国 (United Kingdom) 50 - kanlee
+  type: ss
+  server: 172.99.190.21
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 51 - kanlee
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 52 - kanlee
   type: vmess
-  server: 149.7.16.85
+  server: 149.7.16.72
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -987,7 +515,80 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 106 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 53 - kanlee
+  type: vmess
+  server: 149.7.16.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 54 - kanlee
+  type: vmess
+  server: 87.82.61.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 55 - kanlee
+  type: vmess
+  server: 87.82.61.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 56 - kanlee
+  type: vmess
+  server: 87.82.61.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.24
+- name: 🇬🇧 英国 (United Kingdom) 57 - kanlee
+  type: ss
+  server: 172.99.190.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 58 - kanlee
+  type: vmess
+  server: 38.114.120.181
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 59 - kanlee
+  type: vmess
+  server: 142.202.51.47
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 60 - kanlee
   type: vmess
   server: 87.83.1.33
   port: 11371
@@ -998,9 +599,352 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 107 - kanlee
+- name: 🇬🇧 英国 (United Kingdom) 61 - kanlee
+  type: vmess
+  server: 149.7.16.66
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 62 - kanlee
   type: ss
-  server: 198.244.212.134
+  server: 149.7.16.66
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 63 - kanlee
+  type: vmess
+  server: 87.82.61.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.71
+- name: 🇬🇧 英国 (United Kingdom) 64 - kanlee
+  type: ss
+  server: 149.7.16.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 65 - kanlee
+  type: ss
+  server: 172.99.190.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 66 - kanlee
+  type: ss
+  server: 149.7.16.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 67 - kanlee
+  type: ss
+  server: 172.99.190.252
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 68 - kanlee
+  type: ss
+  server: 142.202.51.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 69 - kanlee
+  type: ss
+  server: 38.114.120.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 70 - kanlee
+  type: vmess
+  server: 149.7.16.108
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 71 - kanlee
+  type: ss
+  server: 198.244.167.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 72 - kanlee
+  type: vmess
+  server: 87.82.61.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.69
+- name: 🇬🇧 英国 (United Kingdom) 73 - kanlee
+  type: ss
+  server: 158.173.134.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 74 - kanlee
+  type: vmess
+  server: 38.114.120.100
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 75 - kanlee
+  type: ss
+  server: 172.99.190.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 76 - kanlee
+  type: ss
+  server: 142.202.51.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 77 - kanlee
+  type: vmess
+  server: 38.114.120.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 78 - kanlee
+  type: vmess
+  server: 158.173.134.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.134.208
+- name: 🇬🇧 英国 (United Kingdom) 79 - kanlee
+  type: ss
+  server: 38.114.120.100
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 80 - kanlee
+  type: ss
+  server: 172.99.190.13
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 81 - kanlee
+  type: vless
+  server: 51.24.252.205
+  port: 443
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws94-bffb.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
+    headers:
+      Host: 51.24.252.205
+- name: 🇬🇧 英国 (United Kingdom) 82 - kanlee
+  type: vmess
+  server: 87.82.61.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 83 - kanlee
+  type: ss
+  server: 198.244.213.46
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 84 - kanlee
+  type: ss
+  server: 172.99.190.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 85 - kanlee
+  type: vmess
+  server: 149.7.16.85
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 86 - kanlee
+  type: vmess
+  server: 87.82.61.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 87 - kanlee
+  type: ss
+  server: 198.244.202.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 88 - kanlee
+  type: vmess
+  server: 87.83.1.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 89 - kanlee
+  type: vmess
+  server: 212.135.83.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 90 - kanlee
+  type: ss
+  server: 142.202.51.12
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 91 - kanlee
+  type: ss
+  server: 38.114.120.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 92 - kanlee
+  type: vless
+  server: 51.24.252.205
+  port: 443
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws94-bffb.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
+    headers:
+      Host: 51.24.252.205
+- name: 🇬🇧 英国 (United Kingdom) 93 - kanlee
+  type: ss
+  server: 142.202.51.112
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 94 - kanlee
+  type: ss
+  server: 38.114.120.125
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 95 - kanlee
+  type: ss
+  server: 172.99.190.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 96 - kanlee
+  type: ss
+  server: 158.173.134.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 97 - kanlee
+  type: vmess
+  server: 87.82.61.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.17
+- name: 🇬🇧 英国 (United Kingdom) 98 - kanlee
+  type: ss
+  server: 142.202.51.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 99 - kanlee
+  type: vmess
+  server: 87.82.61.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 100 - kanlee
+  type: ss
+  server: 87.82.61.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1110,13 +1054,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 98 - kanlee
   - 🇬🇧 英国 (United Kingdom) 99 - kanlee
   - 🇬🇧 英国 (United Kingdom) 100 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 101 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 102 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 103 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 104 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 105 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 106 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 107 - kanlee
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1222,12 +1159,5 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 98 - kanlee
   - 🇬🇧 英国 (United Kingdom) 99 - kanlee
   - 🇬🇧 英国 (United Kingdom) 100 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 101 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 102 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 103 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 104 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 105 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 106 - kanlee
-  - 🇬🇧 英国 (United Kingdom) 107 - kanlee
 rules:
 - MATCH,PROXIES
