@@ -6,20 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - kanlee",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - kanlee",
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - kanlee",
+        "🇱🇺 LU 02 (家宽) - kanlee",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - kanlee",
-        "🇺🇸 美国 (United States) 04 (家宽) - kanlee"
+        "🇯🇵 日本 (Japan) 04 (家宽) - kanlee"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - kanlee",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - kanlee",
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - kanlee",
+        "🇱🇺 LU 02 (家宽) - kanlee",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - kanlee",
-        "🇺🇸 美国 (United States) 04 (家宽) - kanlee"
+        "🇯🇵 日本 (Japan) 04 (家宽) - kanlee"
       ],
       "url": "https://www.google.com/generate_204"
     },
